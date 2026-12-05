@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 
 # todo: keep up-to-date using renovate
-FROM ghcr.io/mobilitydata/gtfs-validator:8.0.1@sha256:26624464be966808662a78c85661b63a313ea936f3a3ee1dbb92c968415275ca AS gtfs-validator
+FROM ghcr.io/mobilitydata/gtfs-validator:9.0.1@sha256:8449ff2663fb041b23caacaf3b3335e900e748da705410a9ffbc51d37fe0669b AS gtfs-validator
 
 FROM node:24-alpine
 
